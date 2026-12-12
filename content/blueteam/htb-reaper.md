@@ -2,6 +2,8 @@
 title: "HTB Sherlock: Reaper"
 date: 2026-11-22
 draft: false
+platform: "HTB Sherlock"
+aliases: ["/sherlocks/htb-reaper/"]
 description: "Walkthrough for HTB Sherlock Reaper (Very Easy, DFIR / Network Forensics). LLMNR/NBT-NS poisoning and NTLM relay attack traced through a packet capture and a Windows Security event log. The attacker poisons a name query, intercepts arthur.kyle's NTLMv2 handshake, and relays it to Forela-Wkstn001 — authenticated by the IP/hostname mismatch in event 4624."
 tags: ["HackTheBox", "DFIR", "Very Easy", "NetworkForensics", "PCAP", "NTLM", "Wireshark", "tshark", "EventLog", "LLMRPoisoning", "NTLMRelay", "Responder", "sherlocks"]
 categories: ["HTB Sherlocks"]

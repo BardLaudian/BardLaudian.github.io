@@ -54,8 +54,8 @@ theme = "custom"
     weight = 20
 
 [[languages.en.menu.main]]
-    name   = "Sherlocks"
-    url    = "/sherlocks/"
+    name   = "Blue Team"
+    url    = "/blueteam/"
     weight = 25
 
 [[languages.en.menu.main]]
@@ -85,8 +85,8 @@ theme = "custom"
     weight = 20
 
 [[languages.es.menu.main]]
-    name   = "Sherlocks"
-    url    = "/sherlocks/"
+    name   = "Blue Team"
+    url    = "/blueteam/"
     weight = 25
 
 [[languages.es.menu.main]]

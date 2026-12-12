@@ -2,6 +2,8 @@
 title: "HTB Sherlock: Vantage"
 date: 2026-10-25
 draft: false
+platform: "HTB Sherlock"
+aliases: ["/sherlocks/htb-vantage/"]
 description: "Walkthrough del Sherlock Vantage de HTB (Muy Fácil, DFIR / Forense de Red). Dos PCAPs de una nube OpenStack (dashboard Horizon + APIs). Seguimos al atacante desde el fuzzing de vhosts con ffuf, el acceso al dashboard mediante adivinación de contraseña, la enumeración de la API de OpenStack, el robo de datos en Swift (user-details.csv, employee-details.csv) y la persistencia con un nuevo usuario admin (jellibean) — todo en tráfico HTTP en claro."
 tags: ["HackTheBox", "DFIR", "Very Easy", "NetworkForensics", "PCAP", "OpenStack", "Wireshark", "tshark", "CloudSecurity", "Swift", "Keystone", "sherlocks"]
 categories: ["HTB Sherlocks"]

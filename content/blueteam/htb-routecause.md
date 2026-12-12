@@ -2,6 +2,8 @@
 title: "HTB Sherlock: RouteCause"
 date: 2026-12-06
 draft: false
+platform: "HTB Sherlock"
+aliases: ["/sherlocks/htb-routecause/"]
 description: "Walkthrough for HTB Sherlock RouteCause (Easy, DFIR / Network Forensics). Full WordPress compromise in 20 minutes traced through a plain-HTTP capture. Chain: unauthenticated SQL injection via REST batch API (CVE-2026-63030 + CVE-2026-60137) → webshell plugin → hidden backdoor admin → vulnerable Career Section plugin (CVE-2026-6271) → mu-plugins hider → backup destruction."
 tags: ["HackTheBox", "DFIR", "Easy", "NetworkForensics", "PCAP", "WordPress", "SQLInjection", "Webshell", "Wireshark", "tshark", "CVE-2026-63030", "CVE-2026-60137", "CVE-2026-6271", "sherlocks"]
 categories: ["HTB Sherlocks"]

@@ -2,6 +2,8 @@
 title: "HTB Sherlock: ElectricBreeze-1"
 date: 2026-11-01
 draft: false
+platform: "HTB Sherlock"
+aliases: ["/sherlocks/htb-electricbreeze-1/"]
 description: "Walkthrough for HTB Sherlock ElectricBreeze-1 (Very Easy, CTI). Open-source research on Volt Typhoon (G1017) using MITRE ATT&CK, the Lumen Black Lotus Labs Versa Director report, CISA advisory AA24-038A and VirusTotal. Covers credential dumping techniques, the VersaMem web shell (CVE-2024-39717), IOC pivoting from MITRE to primary sources, and Volt Typhoon's Living off the Land evasion strategy."
 tags: ["HackTheBox", "CTI", "Very Easy", "ThreatIntelligence", "MITRE", "VoltTyphoon", "OpenSource", "sherlocks"]
 categories: ["HTB Sherlocks"]

@@ -2,6 +2,8 @@
 title: "HTB Sherlock: Baggage"
 date: 2026-10-15
 draft: false
+platform: "HTB Sherlock"
+aliases: ["/sherlocks/htb-baggage/"]
 description: "Walkthrough del Sherlock Baggage de HTB (Muy Fácil, DFIR). Triaje KAPE de PROD-WORKSTATIO. Uso de ShellBags, UserAssist y TypedPaths para reconstruir cómo el atacante descargó Everything.exe, exploró carpetas sensibles, accedió a un recurso de red y preparó datos para exfiltración — todo a partir de hives de registro."
 tags: ["HackTheBox", "DFIR", "Very Easy", "ShellBags", "UserAssist", "TypedPaths", "KAPE", "Forensics", "Registry", "sherlocks"]
 categories: ["HTB Sherlocks"]

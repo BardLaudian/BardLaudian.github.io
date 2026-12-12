@@ -103,19 +103,28 @@ if (revealEls.length) {
 /* ============================================================
    DIFFICULTY FILTER (posts list)
    ============================================================ */
-const filterBtns = document.querySelectorAll('.filter-btn')
+const filterBars = document.querySelectorAll('.filter-bar')
 const postCards  = document.querySelectorAll('.post-card')
 
-if (filterBtns.length && postCards.length) {
-  filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      filterBtns.forEach(b => b.classList.remove('filter-btn--active'))
-      btn.classList.add('filter-btn--active')
-
-      const filter = btn.dataset.filter
-      postCards.forEach(card => {
-        const show = filter === 'all' || card.dataset.difficulty === filter
-        card.style.display = show ? '' : 'none'
+if (filterBars.length && postCards.length) {
+  const active = {}
+  const applyFilters = () => {
+    postCards.forEach(card => {
+      const show = Object.entries(active).every(
+        ([group, value]) => value === 'all' || card.dataset[group] === value
+      )
+      card.style.display = show ? '' : 'none'
+    })
+  }
+  filterBars.forEach(bar => {
+    const group = bar.dataset.filterGroup || 'difficulty'
+    active[group] = 'all'
+    bar.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        bar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('filter-btn--active'))
+        btn.classList.add('filter-btn--active')
+        active[group] = btn.dataset.filter
+        applyFilters()
       })
     })
   })

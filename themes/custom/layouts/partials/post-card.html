@@ -5,11 +5,14 @@
   {{ if or (eq . "Linux") (eq . "Windows") (eq . "FreeBSD") (eq . "Android") (eq . "macOS") }}{{ $os = . }}{{ end }}
 {{ end }}
 
-<article class="post-card" data-difficulty="{{ $difficulty | lower }}" data-reveal>
+<article class="post-card" data-difficulty="{{ $difficulty | lower }}" data-platform="{{ .Params.platform | lower }}" data-reveal>
   <a href="{{ .RelPermalink }}" class="post-card__link">
     <div class="post-card__meta">
       {{ if $difficulty }}
         <span class="badge badge--{{ $difficulty | lower }}">{{ $difficulty }}</span>
+      {{ end }}
+      {{ with .Params.platform }}
+        <span class="badge badge--platform">{{ . }}</span>
       {{ end }}
       {{ if $os }}
         <span class="badge badge--os badge--os-{{ $os | lower }}">{{ $os }}</span>

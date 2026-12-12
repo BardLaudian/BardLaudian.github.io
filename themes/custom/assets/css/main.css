@@ -643,6 +643,7 @@ table tr:hover { background: var(--surface-2); }
 .badge--default     { color: var(--text-muted); background: var(--surface-2); border-color: var(--border); }
 .badge--cat         { color: var(--text-muted); background: var(--surface-2); border-color: var(--border); }
 
+.badge--platform    { color: var(--text-muted); background: transparent; border-color: var(--border); }
 .badge--os          { color: var(--text-muted); background: var(--surface-2); border-color: var(--border); }
 .badge--os-linux    { color: var(--linux);   background: var(--linux-bg);   border-color: rgba(159,238,0,.35); }
 .badge--os-windows  { color: var(--windows); background: var(--windows-bg); border-color: rgba(88,166,255,.35); }
