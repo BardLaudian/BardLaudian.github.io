@@ -54,6 +54,11 @@ theme = "custom"
     weight = 20
 
 [[languages.en.menu.main]]
+    name   = "Sherlocks"
+    url    = "/sherlocks/"
+    weight = 25
+
+[[languages.en.menu.main]]
     name   = "Projects"
     url    = "/projects/"
     weight = 30
@@ -78,6 +83,11 @@ theme = "custom"
     name   = "Honeypot"
     url    = "/honeypot/"
     weight = 20
+
+[[languages.es.menu.main]]
+    name   = "Sherlocks"
+    url    = "/sherlocks/"
+    weight = 25
 
 [[languages.es.menu.main]]
     name   = "Proyectos"
