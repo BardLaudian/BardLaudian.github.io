@@ -18,6 +18,8 @@
   --text-subtle: #484f58;
 
   /* Difficulty */
+  --very-easy:    #58a6ff;
+  --very-easy-bg: rgba(88,166,255,.12);
   --easy:        #3fb950;
   --easy-bg:     rgba(63,185,80,.12);
   --medium:      #d29922;
@@ -626,6 +628,9 @@ table tr:hover { background: var(--surface-2); }
   border: 1px solid;
 }
 
+.badge--very\ easy,
+.badge--very-easy,
+.badge--diff-very-easy { color: var(--very-easy); background: var(--very-easy-bg); border-color: var(--very-easy); }
 .badge--easy,
 .badge--diff-easy   { color: var(--easy);   background: var(--easy-bg);   border-color: var(--easy); }
 .badge--medium,
@@ -668,9 +673,10 @@ table tr:hover { background: var(--surface-2); }
 
 .filter-btn:hover { border-color: var(--accent); color: var(--text); }
 .filter-btn--active { background: var(--accent-dim); border-color: var(--accent); color: var(--accent); }
-.filter-btn--easy:hover   { border-color: var(--easy); color: var(--easy); }
-.filter-btn--medium:hover { border-color: var(--medium); color: var(--medium); }
-.filter-btn--hard:hover   { border-color: var(--hard); color: var(--hard); }
+.filter-btn--very-easy:hover { border-color: var(--very-easy); color: var(--very-easy); }
+.filter-btn--easy:hover      { border-color: var(--easy); color: var(--easy); }
+.filter-btn--medium:hover    { border-color: var(--medium); color: var(--medium); }
+.filter-btn--hard:hover      { border-color: var(--hard); color: var(--hard); }
 
 /* ============================================================
    ARTICLE SINGLE
