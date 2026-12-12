@@ -142,17 +142,6 @@ phishing email, and monitor the host for new alerts.
 3. The macro never completes its PowerShell download, so no traffic reaches the C2.
 4. The SOC confirms the hash, the cleanup and the absence of C2 traffic, then closes the alert as a True Positive.
 
-**SOC104 vs. SOC109:**
-
-| | SOC104 (Invoice.exe) | SOC109 (1word.doc) |
-|---|----------------------|--------------------|
-| Malware | Executable, tied to Maze ransomware | Word macro dropper (Emotet) |
-| Device Action | **Allowed** | **Cleaned** |
-| Quarantined | No | Yes |
-| C2 contacted | Yes | No |
-| Response | Isolate host, full incident response | Block IOCs, monitor |
-| Verdict | True Positive | True Positive |
-
 **What I learned:**
 
 - **`Device Action` decides the whole investigation:** `Allowed` means assume compromise, `Cleaned` means prove it was stopped in time.
