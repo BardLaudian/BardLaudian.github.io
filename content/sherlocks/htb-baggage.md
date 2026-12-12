@@ -1,6 +1,6 @@
 ---
 title: "HTB Sherlock: Baggage"
-date: 2026-12-12
+date: 2026-10-15
 draft: false
 description: "Walkthrough for HTB Sherlock Baggage (Very Easy, DFIR). KAPE triage from PROD-WORKSTATIO. Using ShellBags, UserAssist and TypedPaths to reconstruct how an attacker downloaded Everything.exe, browsed sensitive folders, accessed a network share and staged data for exfiltration — all from registry hives alone."
 tags: ["HackTheBox", "DFIR", "Very Easy", "ShellBags", "UserAssist", "TypedPaths", "KAPE", "Forensics", "Registry", "sherlocks"]
