@@ -1,18 +1,19 @@
 ---
-title: "LetsDefend: SOC104 - Malware Detected (Purchase-Order_NO.231101.exe)"
+title: "HTB SOC Range: SOC104 - Malware Detected (Purchase-Order_NO.231101.exe)"
 date: 2026-12-20
 draft: false
-platform: "LetsDefend"
-description: "Walkthrough de la alerta LetsDefend SOC104 - Malware Detected (Easy, severidad Critical). Un ejecutable disfrazado de orden de compra se permite ejecutar en JohnComputer. Confirmamos que el hash es malicioso, comprobamos que no hubo cuarentena, rastreamos sus indicadores de red en los logs para probar que el host alcanzó el C2 y cerramos el caso como True Positive con contención."
-tags: ["LetsDefend", "SOC", "Easy", "Malware", "Stealer", "C2", "Phishing", "T1204", "BlueTeam", "blueteam"]
-categories: ["LetsDefend Alerts"]
+platform: "HTB SOC Range"
+aliases: ["/blueteam/letsdefend-soc104-purchase-order/"]
+description: "Walkthrough de la alerta HTB SOC Range SOC104 - Malware Detected (Easy, severidad Critical). Un ejecutable disfrazado de orden de compra se permite ejecutar en JohnComputer. Confirmamos que el hash es malicioso, comprobamos que no hubo cuarentena, rastreamos sus indicadores de red en los logs para probar que el host alcanzó el C2 y cerramos el caso como True Positive con contención."
+tags: ["HackTheBox", "SOC", "Easy", "Malware", "Stealer", "C2", "Phishing", "T1204", "BlueTeam", "blueteam"]
+categories: ["HTB SOC Range Alerts"]
 ---
 
 {{< lead >}}
-Walkthrough de una alerta **SOC104 - Malware Detected** de LetsDefend, generada el 29 de octubre de 2020. Dificultad **Easy**, severidad **Critical**. Un ejecutable disfrazado de orden de compra pudo ejecutarse en una estación de trabajo. Confirmamos que el hash es malicioso, comprobamos que el fichero no fue puesto en cuarentena y rastreamos sus indicadores de red en los logs para probar que el host alcanzó el **C2**. El caso se cierra como **True Positive** con contención.
+Walkthrough de una alerta **SOC104 - Malware Detected** de HTB SOC Range, generada el 29 de octubre de 2020. Dificultad **Easy**, severidad **Critical**. Un ejecutable disfrazado de orden de compra pudo ejecutarse en una estación de trabajo. Confirmamos que el hash es malicioso, comprobamos que el fichero no fue puesto en cuarentena y rastreamos sus indicadores de red en los logs para probar que el host alcanzó el **C2**. El caso se cierra como **True Positive** con contención.
 {{< /lead >}}
 
-{{< badge >}}LetsDefend{{< /badge >}}
+{{< badge >}}HackTheBox{{< /badge >}}
 {{< badge >}}SOC{{< /badge >}}
 {{< badge >}}Easy{{< /badge >}}
 

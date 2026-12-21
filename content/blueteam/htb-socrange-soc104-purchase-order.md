@@ -1,18 +1,19 @@
 ---
-title: "LetsDefend: SOC104 - Malware Detected (Purchase-Order_NO.231101.exe)"
+title: "HTB SOC Range: SOC104 - Malware Detected (Purchase-Order_NO.231101.exe)"
 date: 2026-12-20
 draft: false
-platform: "LetsDefend"
-description: "Walkthrough for the LetsDefend alert SOC104 - Malware Detected (Easy, Critical severity). An executable disguised as a purchase order is allowed to run on JohnComputer. We confirm the hash is malicious, check it was not quarantined, trace its network indicators in the logs to prove the host reached the C2, and close the case as a True Positive with containment."
-tags: ["LetsDefend", "SOC", "Easy", "Malware", "Stealer", "C2", "Phishing", "T1204", "BlueTeam", "blueteam"]
-categories: ["LetsDefend Alerts"]
+platform: "HTB SOC Range"
+aliases: ["/blueteam/letsdefend-soc104-purchase-order/"]
+description: "Walkthrough for the HTB SOC Range alert SOC104 - Malware Detected (Easy, Critical severity). An executable disguised as a purchase order is allowed to run on JohnComputer. We confirm the hash is malicious, check it was not quarantined, trace its network indicators in the logs to prove the host reached the C2, and close the case as a True Positive with containment."
+tags: ["HackTheBox", "SOC", "Easy", "Malware", "Stealer", "C2", "Phishing", "T1204", "BlueTeam", "blueteam"]
+categories: ["HTB SOC Range Alerts"]
 ---
 
 {{< lead >}}
-Walkthrough of a **SOC104 - Malware Detected** alert from LetsDefend, raised on 29 Oct 2020. **Easy** difficulty, **Critical** severity. An executable disguised as a purchase order was allowed to run on a workstation. We confirm the hash is malicious, check that the file was not quarantined, and trace its network indicators in the logs to prove the host reached the **C2**. The case closes as a **True Positive** with containment.
+Walkthrough of a **SOC104 - Malware Detected** alert from HTB SOC Range, raised on 29 Oct 2020. **Easy** difficulty, **Critical** severity. An executable disguised as a purchase order was allowed to run on a workstation. We confirm the hash is malicious, check that the file was not quarantined, and trace its network indicators in the logs to prove the host reached the **C2**. The case closes as a **True Positive** with containment.
 {{< /lead >}}
 
-{{< badge >}}LetsDefend{{< /badge >}}
+{{< badge >}}HackTheBox{{< /badge >}}
 {{< badge >}}SOC{{< /badge >}}
 {{< badge >}}Easy{{< /badge >}}
 
