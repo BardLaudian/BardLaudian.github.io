@@ -1482,3 +1482,20 @@ table tr:hover { background: var(--surface-2); }
   .section { padding: 2.5rem 0; }
   .hero__stats { flex-direction: column; }
 }
+
+/* ============================================================
+   MERMAID DIAGRAMS
+   ============================================================ */
+.article__body pre.mermaid {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1rem;
+  margin: 1.75rem 0;
+  overflow-x: auto;
+  text-align: center;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+.article__body pre.mermaid::before { content: none; }
+.article__body pre.mermaid svg { max-width: 100%; height: auto; margin: 0 auto; }

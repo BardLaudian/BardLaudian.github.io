@@ -20,3 +20,36 @@
   {{ end }}
   <script src="{{ $js.RelPermalink }}" defer></script>
 {{ end }}
+{{ if .Store.Get "hasMermaid" }}
+<script src="{{ "js/mermaid.min.js" | relURL }}"></script>
+<script>
+  mermaid.initialize({
+    startOnLoad: true,
+    theme: 'base',
+    securityLevel: 'strict',
+    fontFamily: "'Fira Code', Consolas, monospace",
+    themeVariables: {
+      background: '#0f1318',
+      primaryColor: '#161b22',
+      primaryTextColor: '#e6edf3',
+      primaryBorderColor: '#9fee00',
+      secondaryColor: '#1c2330',
+      tertiaryColor: '#0f1318',
+      lineColor: '#7d8590',
+      textColor: '#e6edf3',
+      mainBkg: '#161b22',
+      nodeBorder: '#9fee00',
+      clusterBkg: '#0f1318',
+      clusterBorder: '#21262d',
+      edgeLabelBackground: '#0a0d12',
+      actorBkg: '#161b22',
+      actorBorder: '#9fee00',
+      actorTextColor: '#e6edf3',
+      signalColor: '#7d8590',
+      signalTextColor: '#e6edf3',
+      noteBkgColor: '#1c2330',
+      noteTextColor: '#e6edf3'
+    }
+  })
+</script>
+{{ end }}
